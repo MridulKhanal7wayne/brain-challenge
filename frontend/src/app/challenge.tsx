@@ -175,7 +175,7 @@ export default function ChallengeScreen() {
         <View style={styles.content}>
           {/* Header */}
           <TouchableOpacity
-            onPress={() => router.back()}
+            onPress={() => router.replace("/dashboard")}
             style={styles.backButton}
           >
             <Text style={styles.backText}>← Back</Text>

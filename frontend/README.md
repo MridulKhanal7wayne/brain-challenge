@@ -1,56 +1,125 @@
-# Welcome to your Expo app 👋
+# 🧠 Brain Challenge
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+### A 30-Day Brain Training Mobile Application
 
-## Get started
+Brain Challenge is a mobile application designed to improve cognitive skills through daily interactive games. Players complete a structured 30-day challenge featuring five brain-training categories: Math, Memory, Logic, Pattern Recognition and Word.
 
-1. Install dependencies
+## 🚀 Features
 
-   ```bash
-   npm install
-   ```
+- **30-Day Challenge:** Structured daily brain-training experience.
+- **Five Game Categories:** Math, Memory, Logic, Pattern and Word.
+- **Time-Based Unlocking:** Each new challenge day unlocks after 24 hours.
+- **Game Timers:** Server-side timer validation for individual games.
+- **User Authentication:** Secure registration and login using JWT.
+- **Score Tracking:** Tracks user scores and game history.
+- **Progress Tracking:** Monitor completed games and daily progress.
+- **Leaderboard:** Backend leaderboard functionality.
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+| Layer | Technologies |
+|---|---|
+| Mobile Frontend | React Native, Expo, TypeScript |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JSON Web Tokens (JWT) |
+| API Communication | Axios |
 
-In the output, you'll find options to open the app in a
+## 📁 Project Structure
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+brain-challenge/
+│
+├── backend/
+│   ├── seed/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   └── routes/
+│   ├── package.json
+│   └── .env.example
+│
+├── frontend/
+│   ├── assets/
+│   ├── src/
+│   │   ├── app/
+│   │   └── services/
+│   ├── package.json
+│   └── app.json
+│
+└── README.md
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## ⚙️ Getting Started
 
-### Other setup steps
+### 1. Clone the repository
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+git clone https://github.com/MridulKhanal7wayne/brain-challenge.git
+cd brain-challenge
+```
 
-## Learn more
+### 2. Backend Setup
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+cd backend
+npm install
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Create a `.env` file in the backend directory:
 
-## Join the community
+```env
+PORT=8000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
 
-Join our community of developers creating universal apps.
+Start the backend:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm run dev
+```
+
+### 3. Frontend Setup
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+Configure the API base URL in:
+
+`frontend/src/services/api.ts`
+
+Replace the local development address with your backend server URL.
+
+Start Expo:
+
+```bash
+npx expo start
+```
+
+## 🔐 Security
+
+- Environment variables are excluded from version control.
+- Passwords are handled through backend authentication logic.
+- Game timing and answer validation are handled server-side.
+- Protected API routes use JWT authentication.
+
+Never commit your actual `.env` file or database credentials.
+
+## 📌 Project Status
+
+The application currently includes its core authentication, gameplay, challenge scheduling and progress-tracking functionality. Deployment and additional production testing are ongoing.
+
+## 👨‍💻 Developer
+
+**Mridul Khanal**
+
+GitHub: [MridulKhanal7wayne](https://github.com/MridulKhanal7wayne)
+
+Project Repository: [Brain Challenge](https://github.com/MridulKhanal7wayne/brain-challenge)
